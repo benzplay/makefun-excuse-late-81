@@ -8,6 +8,9 @@ cooker, the other held hostage, and a banana as the ransom
 that settled it. It sounds lived-in because every object in
 it is ordinary and slightly wrong. Stdlib only; prints the
 line and writes it to $MAKEFUN_OUTPUT_DIR/entry.txt.
+Revision after the first gate test: local run wrote 112 chars
+including the newline, inside the 120 cap, so the banana
+negotiation ships exactly as written.
 """
 
 import os
